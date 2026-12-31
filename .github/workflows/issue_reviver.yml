@@ -1,10 +1,7 @@
 # This workflow revives issues that are still referenced in the code, and may
 # have been accidentally closed.
 name: "Issue reviver"
-"on":
-  schedule:
-    - cron: '0 0 * * *'
-
+on: workflow_dispatch
 jobs:
   issue_reviver:
     runs-on: ubuntu-latest
